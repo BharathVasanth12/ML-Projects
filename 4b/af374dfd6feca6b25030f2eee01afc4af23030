@@ -1,0 +1,386 @@
+.gitignore
+  h_5636401b2999aa 1-226
+Anime-recommendation/README.md
+  h_5636401b2999aa 1-136
+Anime-recommendation/config/config.yaml
+  h_5636401b2999aa 1-7
+Anime-recommendation/config/paths_config.py
+  h_5636401b2999aa 1-5
+Anime-recommendation/notebook/anime-recommendation.ipynb
+  h_5636401b2999aa 1-413
+Anime-recommendation/requirements.txt
+  h_5636401b2999aa 1-13
+Anime-recommendation/setup.py
+  h_5636401b2999aa 1-30
+Anime-recommendation/src/data_ingestion.py
+  h_5636401b2999aa 1-53
+Anime-recommendation/src/exception.py
+  h_5636401b2999aa 1-19
+Anime-recommendation/src/logger.py
+  h_5636401b2999aa 1-20
+Anime-recommendation/utils/common.py
+  h_5636401b2999aa 1-34
+E2E-Ml-Project/requirements.txt
+  h_5636401b2999aa 1
+E2E-Ml-Project/test.py
+  h_5636401b2999aa 1-5
+Hotel_Reservation/.dockerignore
+  h_5636401b2999aa 1-66
+Hotel_Reservation/.gitignore
+  h_5636401b2999aa 1-231
+Hotel_Reservation/Dockerfile
+  h_5636401b2999aa 1-39
+Hotel_Reservation/README.md
+  h_5636401b2999aa 1-258
+Hotel_Reservation/app.py
+  h_5636401b2999aa 1-68
+Hotel_Reservation/config/config.yaml
+  h_5636401b2999aa 1-19
+Hotel_Reservation/config/model_params.py
+  h_5636401b2999aa 1-21
+Hotel_Reservation/config/paths_config.py
+  h_5636401b2999aa 1-17
+Hotel_Reservation/notebook/playground.ipynb
+  h_5636401b2999aa 1-5013
+Hotel_Reservation/pipeline/training_pipeline.py
+  h_5636401b2999aa 1-44
+Hotel_Reservation/requirements.txt
+  h_5636401b2999aa 1-15
+Hotel_Reservation/setup.py
+  h_5636401b2999aa 1-14
+Hotel_Reservation/src/custom_exception.py
+  h_5636401b2999aa 1-18
+Hotel_Reservation/src/data_ingestion.py
+  h_5636401b2999aa 1-67
+Hotel_Reservation/src/data_preprocessing.py
+  h_5636401b2999aa 1-173
+Hotel_Reservation/src/logger.py
+  h_5636401b2999aa 1-19
+Hotel_Reservation/src/model_building.py
+  h_5636401b2999aa 1-203
+Hotel_Reservation/templates/index.html
+  h_5636401b2999aa 1-683
+Hotel_Reservation/templates/index_broken.html
+  h_5636401b2999aa 1-1170
+Hotel_Reservation/utils/common_functions.py
+  h_5636401b2999aa 1-34
+ML-Pipeline-Aws/README.md
+  h_5636401b2999aa 1-45
+ML-Pipeline-Aws/app.py
+  h_5636401b2999aa 1-83
+ML-Pipeline-Aws/red-wine-quality.csv
+  h_5636401b2999aa 1-1600
+ML-Pipeline-Aws/requirement.txt
+  h_5636401b2999aa 1-7
+datascienceproject/.gitignore
+  h_5636401b2999aa 1-210
+datascienceproject/README.md
+  h_5636401b2999aa 1-122
+datascienceproject/app.py
+  h_5636401b2999aa 1-56
+datascienceproject/config/config.yaml
+  h_5636401b2999aa 1-28
+datascienceproject/main.py
+  h_5636401b2999aa 1-57
+datascienceproject/params.yaml
+  h_5636401b2999aa 1-3
+datascienceproject/requirements.txt
+  h_5636401b2999aa 1-17
+datascienceproject/research/research.ipynb
+  h_5636401b2999aa 1-147
+datascienceproject/schema.yaml
+  h_5636401b2999aa 1-16
+datascienceproject/setup.py
+  h_5636401b2999aa 1-40
+datascienceproject/src/datascience/__init__.py
+  h_5636401b2999aa 1-16
+datascienceproject/src/datascience/components/data_ingestion.py
+  h_5636401b2999aa 1-34
+datascienceproject/src/datascience/components/data_transformation.py
+  h_5636401b2999aa 1-28
+datascienceproject/src/datascience/components/data_validation.py
+  h_5636401b2999aa 1-38
+datascienceproject/src/datascience/components/model_evaluation.py
+  h_5636401b2999aa 1-71
+datascienceproject/src/datascience/components/model_trainer.py
+  h_5636401b2999aa 1-27
+datascienceproject/src/datascience/config/configuration.py
+  h_5636401b2999aa 1-93
+datascienceproject/src/datascience/constants/__init__.py
+  h_5636401b2999aa 1-5
+datascienceproject/src/datascience/entity/config_entity.py
+  h_5636401b2999aa 1-42
+datascienceproject/src/datascience/pipeline/data_ingestion_pipeline.py
+  h_5636401b2999aa 1-28
+datascienceproject/src/datascience/pipeline/data_transformation_pipeline.py
+  h_5636401b2999aa 1-28
+datascienceproject/src/datascience/pipeline/data_validation_pipeline.py
+  h_5636401b2999aa 1-25
+datascienceproject/src/datascience/pipeline/model_evaluation_pipeline.py
+  h_5636401b2999aa 1-15
+datascienceproject/src/datascience/pipeline/model_trainer_pipeline.py
+  h_5636401b2999aa 1-16
+datascienceproject/src/datascience/pipeline/prediction_pipeline.py
+  h_5636401b2999aa 1-14
+datascienceproject/src/datascience/utils/common.py
+  h_5636401b2999aa 1-111
+datascienceproject/template.py
+  h_5636401b2999aa 1-46
+datascienceproject/templates/index.html
+  h_5636401b2999aa 1-119
+datascienceproject/templates/results.html
+  h_5636401b2999aa 1-2
+employee_attrition_prediction/.gitignore
+  h_5636401b2999aa 1-210
+employee_attrition_prediction/.streamlit/config.toml
+  h_5636401b2999aa 1-15
+employee_attrition_prediction/Dockerfile
+  h_5636401b2999aa 1-27
+employee_attrition_prediction/README.md
+  h_5636401b2999aa 1-640
+employee_attrition_prediction/data.csv
+  h_5636401b2999aa 1-59603
+employee_attrition_prediction/deployment.yaml
+  h_5636401b2999aa 1-59
+employee_attrition_prediction/employee_attrition_prediction.ipynb
+  h_5636401b2999aa 1-6444
+employee_attrition_prediction/fastApi_impl.py
+  h_5636401b2999aa 1-235
+employee_attrition_prediction/requirements.txt
+  h_5636401b2999aa 1-20
+employee_attrition_prediction/streamlit_app.py
+  h_5636401b2999aa 1-309
+employee_attrition_prediction/templates/index.html
+  h_5636401b2999aa 1-641
+loan_prediction/.dvc/.gitignore
+  h_5636401b2999aa 1
+loan_prediction/.dvc/config
+  h_5636401b2999aa 1-3
+loan_prediction/.dvcignore
+  h_5636401b2999aa 1-3
+loan_prediction/.gitignore
+  h_5636401b2999aa 1-91
+loan_prediction/README.MD
+  h_5636401b2999aa 1-275
+loan_prediction/architecture.drawio
+  h_5636401b2999aa 1-136
+loan_prediction/config/encoding.yaml
+  h_5636401b2999aa 1-29
+loan_prediction/config/params.yaml
+  h_5636401b2999aa 1-58
+loan_prediction/dvc.lock
+  h_5636401b2999aa 1-213
+loan_prediction/dvc.yaml
+  h_5636401b2999aa 1-97
+loan_prediction/playground/playground.ipynb
+  h_5636401b2999aa 1-3364
+loan_prediction/requirements.txt
+  h_5636401b2999aa 1-16
+loan_prediction/setup.py
+  h_5636401b2999aa 1-16
+loan_prediction/src/app.py
+  h_5636401b2999aa 1-135
+loan_prediction/src/config.py
+  h_5636401b2999aa 1-67
+loan_prediction/src/data_ingestion.py
+  h_5636401b2999aa 1-36
+loan_prediction/src/evaluation.py
+  h_5636401b2999aa 1-181
+loan_prediction/src/feature_engineering.py
+  h_5636401b2999aa 1-122
+loan_prediction/src/logger.py
+  h_5636401b2999aa 1-31
+loan_prediction/src/main.py
+  h_5636401b2999aa 1-176
+loan_prediction/src/model.py
+  h_5636401b2999aa 1-93
+loan_prediction/src/preprocessing.py
+  h_5636401b2999aa 1-418
+loan_prediction/src/static/app.js
+  h_5636401b2999aa 1-90
+loan_prediction/src/static/style.css
+  h_5636401b2999aa 1-321
+loan_prediction/src/templates/index.html
+  h_5636401b2999aa 1-183
+loan_prediction/src/utils.py
+  h_5636401b2999aa 1-58
+ml-adult-income/.idea/.gitignore
+  h_5636401b2999aa 1-5
+ml-adult-income/.idea/copilot.data.migration.ask2agent.xml
+  h_5636401b2999aa 1-6
+ml-adult-income/.idea/inspectionProfiles/Project_Default.xml
+  h_5636401b2999aa 1-13
+ml-adult-income/.idea/inspectionProfiles/profiles_settings.xml
+  h_5636401b2999aa 1-6
+ml-adult-income/.idea/material_theme_project_new.xml
+  h_5636401b2999aa 1-12
+ml-adult-income/.idea/misc.xml
+  h_5636401b2999aa 1-7
+ml-adult-income/.idea/ml-adult-income.iml
+  h_5636401b2999aa 1-10
+ml-adult-income/.idea/modules.xml
+  h_5636401b2999aa 1-8
+ml-adult-income/.idea/vcs.xml
+  h_5636401b2999aa 1-6
+ml-adult-income/README.md
+  h_5636401b2999aa 1-46
+ml-adult-income/adult_income.ipynb
+  h_5636401b2999aa 1-5135
+ml-adult-income/data.csv
+  h_5636401b2999aa 1-48843
+ml-adult-income/requirements.txt
+  h_5636401b2999aa 1-11
+mobilepricecalculation/.gitignore
+  h_5636401b2999aa 1-207
+mobilepricecalculation/README.md
+  h_5636401b2999aa 1-2
+mobilepricecalculation/mob_price_classification_train.csv
+  h_5636401b2999aa 1-2001
+mobilepricecalculation/requirements.txt
+  h_5636401b2999aa 1-5
+mobilepricecalculation/research.ipynb
+  h_5636401b2999aa 1-1343
+mobilepricecalculation/script.py
+  h_5636401b2999aa 1-100
+mobilepricecalculation/test-v-1.csv
+  h_5636401b2999aa 1-1701
+mobilepricecalculation/train-v-1.csv
+  h_5636401b2999aa 1-1701
+modular-project/.gitignore
+  h_5636401b2999aa 1-5
+modular-project/README.md
+  h_5636401b2999aa 1-3
+modular-project/application.py
+  h_5636401b2999aa 1-47
+modular-project/main.py
+  h_5636401b2999aa 1-38
+"modular-project/notebook/1 . EDA STUDENT PERFORMANCE .ipynb"
+  h_5636401b2999aa 1-1836
+"modular-project/notebook/2. MODEL TRAINING.ipynb"
+  h_5636401b2999aa 1-1053
+modular-project/notebook/SMSSpamCollection.txt
+  h_5636401b2999aa 1-5574
+modular-project/notebook/all_kindle_review.csv
+  h_5636401b2999aa 1-12002
+modular-project/notebook/catboost_info/catboost_training.json
+  h_5636401b2999aa 1-1004
+modular-project/notebook/catboost_info/learn_error.tsv
+  h_5636401b2999aa 1-1001
+modular-project/notebook/catboost_info/time_left.tsv
+  h_5636401b2999aa 1-1001
+modular-project/notebook/data/stud.csv
+  h_5636401b2999aa 1-1001
+modular-project/notebook/nlp.ipynb
+  h_5636401b2999aa 1-27347
+modular-project/requirements.txt
+  h_5636401b2999aa 1-15
+modular-project/setup.py
+  h_5636401b2999aa 1-31
+modular-project/src/components/data_ingestion.py
+  h_5636401b2999aa 1-58
+modular-project/src/components/data_transformation.py
+  h_5636401b2999aa 1-99
+modular-project/src/components/model_trainer.py
+  h_5636401b2999aa 1-119
+modular-project/src/exception.py
+  h_5636401b2999aa 1-19
+modular-project/src/logger.py
+  h_5636401b2999aa 1-20
+modular-project/src/pipeline/predict_pipeline.py
+  h_5636401b2999aa 1-68
+modular-project/src/utils.py
+  h_5636401b2999aa 1-62
+modular-project/templates/confirmation.html
+  h_5636401b2999aa 1-12
+modular-project/templates/form.html
+  h_5636401b2999aa 1-40
+modular-project/templates/home.html
+  h_5636401b2999aa 1-111
+modular-project/templates/homepage.html
+  h_5636401b2999aa 1-12
+modular-project/templates/index.html
+  h_5636401b2999aa 1
+processed-data-credit-score/.dvc/.gitignore
+  h_5636401b2999aa 1-3
+processed-data-credit-score/.dvc/config
+  h_5636401b2999aa 1-5
+processed-data-credit-score/.dvcignore
+  h_5636401b2999aa 1-3
+processed-data-credit-score/.gitignore
+  h_5636401b2999aa 1-211
+processed-data-credit-score/.streamlit/config.toml
+  h_5636401b2999aa 1-6
+processed-data-credit-score/README.md
+  h_5636401b2999aa 1-214
+processed-data-credit-score/data.csv.dvc
+  h_5636401b2999aa 1-5
+processed-data-credit-score/processed-data-credit-score.ipynb
+  h_5636401b2999aa 1-4069
+processed-data-credit-score/requirements.txt
+  h_5636401b2999aa 1-28
+processed-data-credit-score/streamlit_app.py
+  h_5636401b2999aa 1-382
+titanic-etl/.astro/config.yaml
+  h_5636401b2999aa 1-11
+titanic-etl/.astro/dag_integrity_exceptions.txt
+  h_5636401b2999aa 1
+titanic-etl/.astro/test_dag_integrity_default.py
+  h_5636401b2999aa 1-141
+titanic-etl/.dockerignore
+  h_5636401b2999aa 1-8
+titanic-etl/.gitignore
+  h_5636401b2999aa 1-11
+titanic-etl/Dockerfile
+  h_5636401b2999aa 1-5
+titanic-etl/README.md
+  h_5636401b2999aa 1-45
+titanic-etl/airflow_settings.yaml
+  h_5636401b2999aa 1-16
+titanic-etl/dags/exampledag.py
+  h_5636401b2999aa 1-98
+titanic-etl/dags/extract_data_gcp.py
+  h_5636401b2999aa 1-156
+titanic-etl/requirements.txt
+  h_5636401b2999aa 1-8
+titanic-etl/setup.py
+  h_5636401b2999aa 1-37
+titanic-etl/src/exception.py
+  h_5636401b2999aa 1-19
+titanic-etl/src/logger.py
+  h_5636401b2999aa 1-20
+titanic-etl/tests/dags/test_dag_example.py
+  h_5636401b2999aa 1-83
+titanic/.gitignore
+  h_5636401b2999aa 1
+titanic/.gradio/certificate.pem
+  h_5636401b2999aa 1-31
+titanic/.gradio/flagged/dataset1.csv
+  h_5636401b2999aa 1-5
+titanic/.gradio/flagged/dataset2.csv
+  h_5636401b2999aa 1-2
+titanic/README.md
+  h_5636401b2999aa 1-259
+titanic/app.py
+  h_5636401b2999aa 1-34
+titanic/data.csv
+  h_5636401b2999aa 1-892
+titanic/requirements.txt
+  h_5636401b2999aa 1-10
+titanic/titanic-survival.ipynb
+  h_5636401b2999aa 1-2163
+titanic/titanic_clean_data.csv
+  h_5636401b2999aa 1-892
+titanic/titanic_mlflow_integration.ipynb
+  h_5636401b2999aa 1-2708
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4baf374dfd6feca6b25030f2eee01afc4af23030",
+  "prompts": {},
+  "humans": {
+    "h_5636401b2999aa": {
+      "author": "BharathVasanth12 <Bharath.vasanthkumar@gmail.com>"
+    }
+  }
+}
