@@ -1,0 +1,28 @@
+# Core data science packages
+numpy==2.3.5
+pandas==2.3.3
+matplotlib==3.10.7
+seaborn==0.13.2
+scipy==1.16.3
+
+# Machine learning
+scikit-learn==1.7.2
+joblib==1.5.2
+imbalanced-learn==0.12.4
+xgboost==3.1.2
+
+# Statistical analysis
+statsmodels==0.14.4
+
+# Jupyter notebook support
+ipykernel==7.1.0
+ipython==9.8.0
+
+# Additional dependencies
+python-dateutil==2.9.0.post0
+pytz==2025.2
+tzdata==2025.2
+
+dvc
+dvc-s3
+mlflow

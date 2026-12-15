@@ -1,0 +1,16 @@
+# Local `astro dev` only — defines connections so tasks can resolve them.
+# Adjust host/login/password/schema to match your Postgres. On Astro Cloud,
+# create the same conn_id under Admin → Connections (or deployment env/secrets).
+
+airflow:
+  connections:
+    # Host must match Astro/Podman DNS from the scheduler/worker (often postgres-1, not postgres).
+    - conn_id: postgress_default
+      conn_type: postgres
+      conn_host: postgres-1
+      conn_schema: postgres
+      conn_login: postgres
+      conn_password: postgres
+      conn_port: 5432
+  pools: []
+  variables: []

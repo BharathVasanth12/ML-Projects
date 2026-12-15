@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+mlflow
+statsmodels
+scikit-learn
+
+tensorflow
+wordcloud
+
+google-cloud-storage
+pyyaml

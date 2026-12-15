@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+seaborn
+mlflow
+statsmodels
+scikit-learn
+psycopg2

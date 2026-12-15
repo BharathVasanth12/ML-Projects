@@ -1,0 +1,15 @@
+pandas
+numpy
+mlflow<3
+notebook
+scikit-learn
+matplotlib
+joblib
+ipykernel
+seaborn
+catboost
+xgboost
+dill
+Flask
+Flask-Cors
+-e .
